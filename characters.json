@@ -94,7 +94,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -190,7 +191,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -287,7 +289,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -384,7 +387,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -484,7 +488,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -583,7 +588,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -681,7 +687,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -778,7 +785,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -875,7 +883,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -975,7 +984,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1071,7 +1081,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1167,7 +1178,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1263,7 +1275,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1359,7 +1372,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1455,7 +1469,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 1, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1553,7 +1568,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1651,7 +1667,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": -1, "confidence": 0},
         "born_great_forest": {"value": -1, "confidence": 0},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1747,7 +1764,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1841,7 +1859,8 @@
         "born_asura": {"value": -1, "confidence": 0},
         "born_northen_land": {"value": -1, "confidence": 0},
         "born_great_forest": {"value": -1, "confidence": 0},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1938,7 +1957,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2035,7 +2055,8 @@
         "born_asura": {"value": -1, "confidence": 0},
         "born_northen_land": {"value": -1, "confidence": 0},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2129,7 +2150,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2225,7 +2247,8 @@
         "born_asura": {"value": -1, "confidence": 0},
         "born_northen_land": {"value": -1, "confidence": 0},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2321,7 +2344,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 1, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2418,7 +2442,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2512,7 +2537,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 1, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2606,7 +2632,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2700,7 +2727,8 @@
         "born_asura": {"value": -1, "confidence": 0},
         "born_northen_land": {"value": -1, "confidence": 0},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2794,7 +2822,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2888,7 +2917,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2982,7 +3012,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3076,7 +3107,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3172,7 +3204,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3266,7 +3299,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3360,7 +3394,8 @@
         "born_asura": {"value": -1, "confidence": 0},
         "born_northen_land": {"value": -1, "confidence": 0},
         "born_great_forest": {"value": -1, "confidence": 0},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3454,7 +3489,8 @@
         "born_asura": {"value": -1, "confidence": 0},
         "born_northen_land": {"value": -1, "confidence": 0},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3548,7 +3584,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -3642,7 +3679,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3736,7 +3774,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3830,7 +3869,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3924,7 +3964,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": -1, "confidence": 0},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4018,7 +4059,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4112,7 +4154,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4206,7 +4249,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -4300,7 +4344,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 1, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4394,7 +4439,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -4488,7 +4534,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4582,7 +4629,8 @@
         "born_asura": {"value": 1, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -4676,7 +4724,8 @@
         "born_asura": {"value": 0, "confidence": 1},
         "born_northen_land": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4770,7 +4819,8 @@
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4864,7 +4914,8 @@
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4958,7 +5009,8 @@
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5052,7 +5104,8 @@
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
         "born_great_forest": {"value": -1, "confidence": 0},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5146,7 +5199,8 @@
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5240,7 +5294,8 @@
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5334,7 +5389,8 @@
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5428,7 +5484,8 @@
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5522,7 +5579,8 @@
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5616,7 +5674,8 @@
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
         "born_great_forest": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5712,7 +5771,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5806,7 +5866,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5900,7 +5961,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5994,7 +6056,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6088,7 +6151,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6182,7 +6246,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6278,7 +6343,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6374,7 +6440,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6468,7 +6535,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6564,7 +6632,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6658,7 +6727,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6752,7 +6822,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6846,7 +6917,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6942,7 +7014,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7038,7 +7111,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": -1, "confidence": 0}
+        "appear_in_main_story": {"value": -1, "confidence": 0},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -7132,7 +7206,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7228,7 +7303,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7322,7 +7398,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7418,7 +7495,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": -1, "confidence": 0}
       }
     },
     {
@@ -7514,7 +7592,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7610,7 +7689,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 1, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7706,7 +7786,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7802,7 +7883,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7896,7 +7978,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7990,7 +8073,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8084,7 +8168,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8178,7 +8263,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8272,7 +8358,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8366,7 +8453,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8460,7 +8548,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8554,7 +8643,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8648,7 +8738,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8742,7 +8833,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8836,7 +8928,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8930,7 +9023,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9026,7 +9120,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9122,7 +9217,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9216,7 +9312,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9312,7 +9409,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -9406,7 +9504,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9502,7 +9601,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9596,7 +9696,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9692,7 +9793,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9786,7 +9888,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9880,7 +9983,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9976,7 +10080,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10070,7 +10175,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10166,7 +10272,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10262,7 +10369,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10358,7 +10466,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10452,7 +10561,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10546,7 +10656,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10640,7 +10751,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10734,7 +10846,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10828,7 +10941,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10924,7 +11038,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11018,7 +11133,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11114,7 +11230,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11210,7 +11327,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11304,7 +11422,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11398,7 +11517,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11494,7 +11614,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11588,7 +11709,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11682,7 +11804,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11776,7 +11899,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11872,7 +11996,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11966,7 +12091,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12060,7 +12186,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12154,7 +12281,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12250,7 +12378,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12344,7 +12473,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12440,7 +12570,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -12536,7 +12667,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12630,7 +12762,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12726,7 +12859,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12822,7 +12956,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12918,7 +13053,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13014,7 +13150,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13110,7 +13247,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13204,7 +13342,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13298,7 +13437,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13392,7 +13532,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13486,7 +13627,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13580,7 +13722,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13674,7 +13817,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13768,7 +13912,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13865,7 +14010,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13959,7 +14105,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14053,7 +14200,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14149,7 +14297,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14243,7 +14392,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14337,7 +14487,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14431,7 +14582,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14527,7 +14679,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14621,7 +14774,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14715,7 +14869,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14811,7 +14966,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14905,7 +15061,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14999,7 +15156,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15093,7 +15251,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15189,7 +15348,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15285,7 +15445,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15381,7 +15542,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15475,7 +15637,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15569,7 +15732,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15663,7 +15827,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15759,7 +15924,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15853,7 +16019,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 1, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15949,7 +16116,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16045,7 +16213,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16139,7 +16308,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -16235,7 +16405,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16329,7 +16500,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16423,7 +16595,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16519,7 +16692,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16615,7 +16789,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16711,7 +16886,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16805,7 +16981,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16899,7 +17076,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16995,7 +17173,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17089,7 +17268,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17185,7 +17365,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17281,7 +17462,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17375,7 +17557,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17469,7 +17652,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17563,7 +17747,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17659,7 +17844,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17755,7 +17941,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17851,7 +18038,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17945,7 +18133,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18041,7 +18230,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18137,7 +18327,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18233,7 +18424,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 1, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18329,7 +18521,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18423,7 +18616,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18517,7 +18711,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18611,7 +18806,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -18707,7 +18903,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18801,7 +18998,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18897,7 +19095,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18993,7 +19192,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -19087,7 +19287,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -19183,7 +19384,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": -1, "confidence": 0}
+        "appear_in_main_story": {"value": -1, "confidence": 0},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19277,7 +19479,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19371,7 +19574,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19465,7 +19669,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19559,7 +19764,8 @@
         "north_rank_god": {"value": -1, "confidence": 0},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19653,7 +19859,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19749,7 +19956,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19843,7 +20051,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19937,7 +20146,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20031,7 +20241,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20125,7 +20336,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20221,7 +20433,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": -1, "confidence": 0}
+        "appear_in_main_story": {"value": -1, "confidence": 0},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20317,7 +20530,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20411,7 +20625,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20505,7 +20720,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20601,7 +20817,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20695,7 +20912,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20791,7 +21009,8 @@
         "north_rank_god": {"value": -1, "confidence": 0},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20885,7 +21104,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20979,7 +21199,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": -1, "confidence": 0}
+        "appear_in_main_story": {"value": -1, "confidence": 0},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21073,7 +21294,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21167,7 +21389,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 1, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21263,7 +21486,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21359,7 +21583,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 1, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21455,7 +21680,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21551,7 +21777,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": -1, "confidence": 0}
       }
     },
     {
@@ -21645,7 +21872,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21739,7 +21967,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21835,7 +22064,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -21931,7 +22161,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22027,7 +22258,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22123,7 +22355,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22217,7 +22450,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22313,7 +22547,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": -1, "confidence": 0},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": -1, "confidence": 0}
       }
     },
     {
@@ -22407,7 +22642,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22503,7 +22739,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22597,7 +22834,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22693,7 +22931,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22789,7 +23028,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22883,7 +23123,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22977,7 +23218,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23071,7 +23313,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23167,7 +23410,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23261,7 +23505,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23357,7 +23602,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23451,7 +23697,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": 0, "confidence": 1},
         "ability_unknown": {"value": 0, "confidence": 1},
-        "appear_in_main_story": {"value": 1, "confidence": 1}
+        "appear_in_main_story": {"value": 1, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23545,7 +23792,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23639,7 +23887,8 @@
         "north_rank_god": {"value": 0, "confidence": 1},
         "has_demon_eye": {"value": -1, "confidence": 0},
         "ability_unknown": {"value": 1, "confidence": 1},
-        "appear_in_main_story": {"value": 0, "confidence": 1}
+        "appear_in_main_story": {"value": 0, "confidence": 1},
+        "appear_in_redundancy": {"value": 0, "confidence": 1}
       }
     }
   ]
