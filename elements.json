@@ -143,6 +143,11 @@
             "is_combatant"
           ],
           "question": "七大列強"
+        },
+        {
+          "id": "miko",
+          "name": "神子または呪子",
+          "parents": []
         }
       ],
       "question_template": "{name}ですか?"
