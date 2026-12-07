@@ -129,6 +129,12 @@
           "name": "蛇足編で初登場",
           "parents": [],
           "question": "蛇足編で初登場しますか？"
+        },
+        {
+          "id": "died",
+          "name": "寿命以外が原因で死亡",
+          "parents": [],
+          "question": "寿命以外が原因で死亡しましたか？"
         }
       ],
       "question_template": "{name}ですか?"
