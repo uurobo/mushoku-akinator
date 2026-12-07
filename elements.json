@@ -123,6 +123,12 @@
           "name": "本編に登場",
           "parents": [],
           "question": "無職転生本編に登場しますか？"
+        },
+        {
+          "id": "appear_in_redundancy",
+          "name": "蛇足編で初登場",
+          "parents": [],
+          "question": "蛇足編で初登場しますか？"
         }
       ],
       "question_template": "{name}ですか?"
