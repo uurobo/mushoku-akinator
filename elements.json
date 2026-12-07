@@ -135,6 +135,14 @@
           "name": "寿命以外が原因で死亡",
           "parents": [],
           "question": "寿命以外が原因で死亡しましたか？"
+        },
+        {
+          "id": "seven_great_powers",
+          "name": "七大列強",
+          "parents": [
+            "is_combatant"
+          ],
+          "question": "七大列強"
         }
       ],
       "question_template": "{name}ですか?"
