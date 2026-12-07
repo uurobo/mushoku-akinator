@@ -117,6 +117,12 @@
           "parents": [
             "born_continent_millis"
           ]
+        },
+        {
+          "id": "appear_in_main_story",
+          "name": "本編に登場",
+          "parents": [],
+          "question": "無職転生本編に登場しますか？"
         }
       ],
       "question_template": "{name}ですか?"
