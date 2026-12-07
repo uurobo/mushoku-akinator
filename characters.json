@@ -97,7 +97,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -196,7 +197,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -296,7 +298,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -396,7 +399,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -499,7 +503,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -601,7 +606,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -702,7 +708,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -802,7 +809,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -902,7 +910,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": -1, "confidence": 0}
       }
     },
     {
@@ -1005,7 +1014,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1104,7 +1114,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1203,7 +1214,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1302,7 +1314,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1401,7 +1414,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1500,7 +1514,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1601,7 +1616,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1702,7 +1718,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1801,7 +1818,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1898,7 +1916,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -1998,7 +2017,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -2098,7 +2118,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2195,7 +2216,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2294,7 +2316,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2393,7 +2416,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2493,7 +2517,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2590,7 +2615,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2687,7 +2713,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2784,7 +2811,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": -1, "confidence": 0}
+        "seven_great_powers": {"value": -1, "confidence": 0},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2881,7 +2909,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -2978,7 +3007,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3075,7 +3105,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3172,7 +3203,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3271,7 +3303,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3368,7 +3401,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3465,7 +3499,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3562,7 +3597,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3659,7 +3695,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3756,7 +3793,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3853,7 +3891,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -3950,7 +3989,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4047,7 +4087,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4144,7 +4185,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4241,7 +4283,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4338,7 +4381,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4435,7 +4479,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4532,7 +4577,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4629,7 +4675,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4726,7 +4773,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4823,7 +4871,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -4920,7 +4969,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5017,7 +5067,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5114,7 +5165,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5211,7 +5263,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5308,7 +5361,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5405,7 +5459,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5502,7 +5557,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5599,7 +5655,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5696,7 +5753,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5793,7 +5851,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5892,7 +5951,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -5989,7 +6049,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6086,7 +6147,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6183,7 +6245,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6280,7 +6343,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6377,7 +6441,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6476,7 +6541,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6575,7 +6641,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6672,7 +6739,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6771,7 +6839,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6868,7 +6937,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -6965,7 +7035,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7062,7 +7133,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7161,7 +7233,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7260,7 +7333,8 @@
         "appear_in_main_story": {"value": -1, "confidence": 0},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7357,7 +7431,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7456,7 +7531,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7553,7 +7629,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7652,7 +7729,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": -1, "confidence": 0},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7751,7 +7829,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7850,7 +7929,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -7949,7 +8029,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8048,7 +8129,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8145,7 +8227,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8242,7 +8325,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8339,7 +8423,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8436,7 +8521,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8533,7 +8619,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8630,7 +8717,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8727,7 +8815,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8824,7 +8913,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -8921,7 +9011,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9018,7 +9109,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9115,7 +9207,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9212,7 +9305,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9311,7 +9405,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9410,7 +9505,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -9507,7 +9603,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9606,7 +9703,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9703,7 +9801,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9802,7 +9901,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9899,7 +9999,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -9998,7 +10099,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10095,7 +10197,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10192,7 +10295,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10291,7 +10395,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10388,7 +10493,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10487,7 +10593,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10586,7 +10693,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10685,7 +10793,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10782,7 +10891,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10879,7 +10989,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -10976,7 +11087,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11073,7 +11185,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11170,7 +11283,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11269,7 +11383,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11366,7 +11481,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11465,7 +11581,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11564,7 +11681,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11661,7 +11779,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11758,7 +11877,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11857,7 +11977,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -11954,7 +12075,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12051,7 +12173,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12148,7 +12271,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12247,7 +12371,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12344,7 +12469,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12441,7 +12567,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12538,7 +12665,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12637,7 +12765,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12734,7 +12863,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12833,7 +12963,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -12932,7 +13063,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13029,7 +13161,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13128,7 +13261,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13227,7 +13361,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13326,7 +13461,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13425,7 +13561,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13524,7 +13661,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13621,7 +13759,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13718,7 +13857,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13815,7 +13955,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -13912,7 +14053,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14009,7 +14151,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14106,7 +14249,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14203,7 +14347,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14303,7 +14448,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14400,7 +14546,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14497,7 +14644,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14596,7 +14744,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14693,7 +14842,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14790,7 +14940,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14887,7 +15038,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -14986,7 +15138,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15083,7 +15236,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15180,7 +15334,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15279,7 +15434,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15376,7 +15532,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15473,7 +15630,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15570,7 +15728,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15669,7 +15828,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15768,7 +15928,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15867,7 +16028,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -15964,7 +16126,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16061,7 +16224,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16158,7 +16322,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16257,7 +16422,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16354,7 +16520,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16453,7 +16620,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16552,7 +16720,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16649,7 +16818,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16748,7 +16918,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -16845,7 +17016,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -16942,7 +17114,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -17041,7 +17214,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17140,7 +17314,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17239,7 +17414,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17336,7 +17512,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17433,7 +17610,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17532,7 +17710,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17629,7 +17808,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17728,7 +17908,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17827,7 +18008,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -17924,7 +18106,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18021,7 +18204,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18118,7 +18302,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18217,7 +18402,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18316,7 +18502,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18415,7 +18602,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18512,7 +18700,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18611,7 +18800,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18710,7 +18900,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18809,7 +19000,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -18908,7 +19100,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19005,7 +19198,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19102,7 +19296,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19199,7 +19394,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19298,7 +19494,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19395,7 +19592,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19494,7 +19692,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19593,7 +19792,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19690,7 +19890,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19789,7 +19990,8 @@
         "appear_in_main_story": {"value": -1, "confidence": 0},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19886,7 +20088,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -19983,7 +20186,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20080,7 +20284,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20177,7 +20382,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20274,7 +20480,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -20373,7 +20580,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20470,7 +20678,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20567,7 +20776,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20664,7 +20874,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20761,7 +20972,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20860,7 +21072,8 @@
         "appear_in_main_story": {"value": -1, "confidence": 0},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -20959,7 +21172,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21056,7 +21270,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21153,7 +21368,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21252,7 +21468,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -21349,7 +21566,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21448,7 +21666,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21545,7 +21764,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21642,7 +21862,8 @@
         "appear_in_main_story": {"value": -1, "confidence": 0},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21739,7 +21960,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21836,7 +22058,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -21935,7 +22158,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22034,7 +22258,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22133,7 +22358,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22232,7 +22458,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": -1, "confidence": 0},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22329,7 +22556,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -22426,7 +22654,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22525,7 +22754,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 1, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22624,7 +22854,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22723,7 +22954,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22822,7 +23054,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -22919,7 +23152,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": -1, "confidence": 0}
       }
     },
     {
@@ -23018,7 +23252,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": -1, "confidence": 0},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23115,7 +23350,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23214,7 +23450,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23311,7 +23548,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23410,7 +23648,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23509,7 +23748,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23606,7 +23846,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23703,7 +23944,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23800,7 +24042,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 1, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23899,7 +24142,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -23996,7 +24240,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 1, "confidence": 1}
       }
     },
     {
@@ -24095,7 +24340,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -24192,7 +24438,8 @@
         "appear_in_main_story": {"value": 1, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 0, "confidence": 1}
+        "seven_great_powers": {"value": 0, "confidence": 1},
+        "miko": {"value": 0, "confidence": 1}
       }
     },
     {
@@ -24289,7 +24536,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": -1, "confidence": 0},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": -1, "confidence": 0}
       }
     },
     {
@@ -24386,7 +24634,8 @@
         "appear_in_main_story": {"value": 0, "confidence": 1},
         "appear_in_redundancy": {"value": 0, "confidence": 1},
         "died": {"value": 0, "confidence": 1},
-        "seven_great_powers": {"value": 1, "confidence": 1}
+        "seven_great_powers": {"value": 1, "confidence": 1},
+        "miko": {"value": -1, "confidence": 0}
       }
     }
   ]
